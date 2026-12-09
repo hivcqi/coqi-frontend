@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { font-family: 'IBM Plex Sans Thai', sans-serif; }
+body { margin: 0; background: #f8f9fa; color: #1D3557; }
